@@ -4,6 +4,7 @@ import sys
 from game import Game
 
 def main():
+    """Main (function)."""
     pygame.init()
     game = Game()
     game.run()
